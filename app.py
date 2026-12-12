@@ -160,7 +160,7 @@ st.caption("Artist Booking & Tour Management · ATM")
 
 with st.sidebar:
     st.header("ATM")
-    pages = ["Översikt", "Kontakter", "Projekt", "Fakturor", "Kampanjer"]
+    pages = ["Översikt", "Kontakter", "Projekt", "Fakturor", "Kampanjer", "Design"]
     page = st.radio(
         "Navigering",
         pages,
@@ -188,6 +188,10 @@ if page == "Översikt":
         except psycopg.Error:
             st.error("Neon kunde inte nås. Kontrollera DATABASE_URL i Streamlit Secrets.")
     st.info("Projekt och fakturor kopplas in i kommande versioner.")
+
+elif page == "Design":
+    from design_preview import render_design
+    render_design()
 
 elif page == "Kontakter":
     st.subheader("Kontakter")
