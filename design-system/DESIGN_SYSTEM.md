@@ -1,6 +1,6 @@
 # ATM – Designsystem
 
-Status: fristående referens, ännu inte integrerat i sajten. Utgångspunkt: Card Design System v6 och godkända bildförslag från 12 december 2026.
+Status: centralt GitHub-referenssystem, visat i ATM:s isolerade Design-laboratorium. Stilarna är inte implementerade på övriga ATM-sidor. Utgångspunkt: Card Design System v6 och godkända bildförslag från 12 december 2026.
 
 ## Grundregler
 - Mörk skogsgrön bakgrund. Bakgrundens hexvärde är ett förslag.
@@ -26,3 +26,11 @@ Solida kort: `card card--forest card--with-heading` (byt variant efter behov). F
 
 ## Arbetsregler
 Läs detta dokument och CSS-filerna inför varje visuell ändring. Ändra tokens centralt, undvik lokala specialvärden. Ingen befintlig sida får importera filerna innan integration uttryckligen godkänts. CSS-värden är rekonstruktioner av bildförslag och ska verifieras visuellt innan driftsättning. Referensbilder kan läggas i references/ senare.
+
+
+## Designlaboratorium i ATM
+- Vyn **Design** ligger under kugghjulet **Utvecklare** och används för att prova komponenter före eventuell användning på andra sidor.
+- Vyn laddar `design-tokens.css` och `components.css` direkt från den här katalogen i en sandboxad iframe. CSS-reglerna påverkar inte ATM:s övriga sidor.
+- Exempelvyn innehåller enbart exempeldata och gör inga databasändringar.
+- Att en komponent visas i Design innebär inte att den är godkänd för användning i resten av ATM. Sådan implementering kräver Martins uttryckliga godkännande.
+- Nya komponenter och visuella regler ska först dokumenteras i detta system och provas i Design.
