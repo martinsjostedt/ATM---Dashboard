@@ -1,0 +1,30 @@
+/* Import design-tokens.css before this file when integration is approved. */
+.card { box-sizing: border-box; border: 1px solid var(--card-border); border-radius: var(--card-radius); box-shadow: var(--card-shadow); padding: var(--card-padding); }
+.card--forest { background: linear-gradient(135deg, var(--forest-start), var(--forest-end)); color: #fff; }
+.card--white { background: linear-gradient(135deg, var(--white-start), var(--white-end)); color: #17251e; }
+.card--gray { background: linear-gradient(135deg, var(--gray-start), var(--gray-end)); color: #fff; }
+.card--evergreen { background: linear-gradient(135deg, var(--evergreen-start), var(--evergreen-end)); color: #fff; }
+.card--teal { background: linear-gradient(135deg, var(--teal-start), var(--teal-end)); color: #fff; }
+.card--olive { background: linear-gradient(135deg, var(--olive-start), var(--olive-end)); color: #fff; }
+.card--sand { background: linear-gradient(135deg, var(--sand-start), var(--sand-end)); color: #17251e; }
+.card--terracotta { background: linear-gradient(135deg, var(--terracotta-start), var(--terracotta-end)); color: #fff; }
+.card--bordeaux { background: linear-gradient(135deg, var(--bordeaux-start), var(--bordeaux-end)); color: #fff; }
+.card--navy { background: linear-gradient(135deg, var(--navy-start), var(--navy-end)); color: #fff; }
+.card--white { border-color: rgba(255,255,255,.10); box-shadow: 0 12px 28px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.08); }
+.card--glass, .card--glass-neutral, .card--tinted-glass { backdrop-filter: blur(var(--glass-blur)); -webkit-backdrop-filter: blur(var(--glass-blur)); box-shadow: var(--glass-shadow); color: #fff; }
+.card--glass { background: radial-gradient(ellipse at center, rgba(0,0,0,.10) 0%, rgba(0,0,0,.10) 55%, rgba(200,200,200,.035) 80%, rgba(200,200,200,.09) 100%); }
+.card--glass-neutral { --tint: 200,200,200; --edge-mid: .04; --edge-end: .12; }
+.card--tinted-glass, .card--glass-neutral { border-color: rgba(255,255,255,.04); background: radial-gradient(ellipse at center, rgba(0,0,0,.10) 0%, rgba(0,0,0,.10) 55%, rgba(var(--tint), var(--edge-mid,.05)) 82%, rgba(var(--tint), var(--edge-end,.13)) 100%); }
+.card--forest-glass { --tint: var(--forest-tint); }
+.card--white-glass { --tint: var(--white-tint); --edge-mid: .06; --edge-end: .15; }
+.card--gray-glass { --tint: var(--gray-tint); --edge-end: .14; }
+.card--evergreen-glass { --tint: var(--evergreen-tint); }
+.card--teal-glass { --tint: var(--teal-tint); }
+.card--olive-glass { --tint: var(--olive-tint); }
+.card--sand-glass { --tint: var(--sand-tint); }
+.card--terracotta-glass { --tint: var(--terracotta-tint); }
+.card--bordeaux-glass { --tint: var(--bordeaux-tint); }
+.card--navy-glass { --tint: var(--navy-tint); }
+.card--with-heading { padding-top: var(--heading-top); padding-left: var(--heading-left); }
+.card__heading { display: flex; align-items: center; gap: var(--heading-gap); margin: 0; font-family: var(--heading-font); font-size: var(--heading-size); font-weight: var(--heading-weight); line-height: var(--heading-line-height); text-transform: none; }
+.card__heading svg { width: var(--heading-icon-height); height: var(--heading-icon-height); flex: none; stroke: currentColor; }
