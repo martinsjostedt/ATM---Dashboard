@@ -1,0 +1,48 @@
+/* ATM design tokens — standalone, not imported */
+:root {
+  --page-forest: #093828;
+  --card-radius: 24px;
+  --card-padding: 28px;
+  --card-border: rgba(255,255,255,.03);
+  --card-shadow: 0 12px 28px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.02);
+  --glass-shadow: 0 12px 28px rgba(0,0,0,.25);
+  --glass-blur: 12px;
+  --heading-font: Inter, system-ui, sans-serif;
+  --heading-size: 18px;
+  --heading-weight: 600;
+  --heading-line-height: 22px;
+  --heading-top: 16px;
+  --heading-left: 18px;
+  --heading-gap: 7px;
+  --heading-icon-height: 13px;
+  --forest-start: #3E785C;
+  --forest-end: #30654D;
+  --forest-tint: 62,120,92;
+  --white-start: #FAFAFA;
+  --white-end: #F0F1F0;
+  --white-tint: 255,255,255;
+  --gray-start: #454545;
+  --gray-end: #3B3B3B;
+  --gray-tint: 124,124,124;
+  --evergreen-start: #1F4F3C;
+  --evergreen-end: #1D4937;
+  --evergreen-tint: 31,79,60;
+  --teal-start: #2E6F6B;
+  --teal-end: #2A6662;
+  --teal-tint: 46,111,107;
+  --olive-start: #556B46;
+  --olive-end: #4E6240;
+  --olive-tint: 85,107,70;
+  --sand-start: #D7C8B2;
+  --sand-end: #C6B8A4;
+  --sand-tint: 215,200,178;
+  --terracotta-start: #8A4E3B;
+  --terracotta-end: #7F4836;
+  --terracotta-tint: 138,78,59;
+  --bordeaux-start: #6B2E3A;
+  --bordeaux-end: #622A35;
+  --bordeaux-tint: 107,46,58;
+  --navy-start: #2E4A6D;
+  --navy-end: #2A4464;
+  --navy-tint: 46,74,109;
+}
